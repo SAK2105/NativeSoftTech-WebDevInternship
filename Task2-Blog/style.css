@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #4caf50, #2196f3);
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+header .logo span {
+    color: #ffeb3b;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffeb3b;
+}
+
+#menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: white;
+}
+
+/* MAIN CONTENT */
+main {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.content {
+    flex: 3;
+}
+
+.post {
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.post:hover {
+    transform: scale(1.02);
+}
+
+.post img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.post h2 {
+    margin-top: 10px;
+    color: #333;
+}
+
+.post p {
+    color: #555;
+}
+
+.post a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2196f3;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.post a:hover {
+    color: #4caf50;
+}
+
+/* SIDEBAR */
+aside {
+    flex: 1;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+aside h3 {
+    margin-bottom: 10px;
+    color: #2196f3;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    padding: 5px 0;
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: linear-gradient(90deg, #4caf50, #2196f3);
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    aside {
+        margin-top: 20px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #2196f3;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+}
+
+.show-menu {
+    display: flex !important;
+}
